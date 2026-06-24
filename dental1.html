@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <style>
+        #book{
+        display:none;
+        }
+    </style>
+</head>
+<body>
+    <select name="dental" id="dental" onchange="sumbit()">
+        <option value="0">-- select tretment--</option>
+        <option value="500">Teeth cleanings</option>
+        <option value="1500">Fillings</option>
+        <option value="2500">Root Canal Treatment</option>
+        <option value="12000">RCT + Cover</option>
+        <option value="35000">Braces/Invisalign</option>
+    </select>
+<br><br>
+
+    <div id="disp">
+        
+    </div>
+    <div id="book">
+        <span>book appointment</span>
+        <input type="date" name="date" id="date">
+        <input type="submit">
+    </div>
+    <script src="js/dental.js"></script>
+</body>
+</html>

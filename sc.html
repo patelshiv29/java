@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" id="school">
+        <input type="text" name="name" placeholder="enter your name">
+        <br><br>
+        <input type="number" name="roll no" placeholder="enter your roll number">
+        <br><br>
+        <input type="number" name="std" placeholder="enter your std">
+        <br><br>
+        <input type="number" name="per" placeholder="enter your per">
+        <br><br>
+        <input type="submit">
+        <br><br>
+      
+
+
+
+    </form>
+   
+   <input type="text" id="search" placeholder="Search by name">
+<button onclick="handleSearch()">Search</button>
+<select id="sort" onchange="handleSort()">
+    <option value="">Sort By</option>
+    <option value="low">std Low to High</option>
+    <option value="high">std High to Low</option>
+</select>
+     <div id="disp">
+            
+        </div>
+    <script src="js/sc.js"></script>
+</body>
+</html>
